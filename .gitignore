@@ -1,0 +1,10 @@
+# GoLand/JetBrains IDE ayarları
+.idea/
+
+# Go build çıktıları (Windows)
+*.exe
+*.exe~
+
+# Go modül önbelleği
+*.work
+*.work.sum
